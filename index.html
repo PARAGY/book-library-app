@@ -1,0 +1,32 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyBookShelf</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>📚 My Book Library</h1>
+
+  <form id="book-form">
+    
+    <input type="text" id="search" placeholder="Search books by title...">
+    <button id="search-btn" type="button">search</button>
+    <button id="clear-btn" type="button">Clear</button>
+    <input type="text" id="title" placeholder="Book Title" required>
+    <input type="text" id="author" placeholder="Author" required>
+    <input type="number" id="pages" placeholder="Pages" required>
+    <select id="status">
+      <option value="Unread">Unread</option>
+      <option value="Read">Read</option>
+    </select>
+    <button type="submit">Add Book</button>
+  </form>
+
+  <div id="library"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
